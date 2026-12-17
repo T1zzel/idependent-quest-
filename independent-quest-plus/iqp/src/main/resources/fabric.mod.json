@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "iqp",
+  "version": "${version}",
+  "name": "Independent Quest+",
+  "description": "Einfaches Questsystem mit Editor im Spiel.",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["de.iqp.IqpMod"],
+    "client": ["de.iqp.client.IqpClient"]
+  },
+  "depends": { "fabricloader": ">=0.20.1", "minecraft": "~26.3", "java": ">=25", "fabric-api": "*" }
+}
